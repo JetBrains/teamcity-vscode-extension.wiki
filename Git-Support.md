@@ -1,0 +1,1 @@
+> **Important:** The preferred way of running personal builds with Git on TeamCity is to use [Branch Remote Run Trigger](https://confluence.jetbrains.com/display/TCD18/Branch+Remote+Run+Trigger) which creates builds on branches in TeamCity.
