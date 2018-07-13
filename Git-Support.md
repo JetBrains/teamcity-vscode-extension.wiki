@@ -7,7 +7,7 @@ Please note that **experimental** Git support has some limitations:
 - local branch should not contain any not-pushed commits;
 - last commit in the branch should be already processed by TeamCity server.
 
-Given the above, if you wish to enable experimental Git support, add the following entry to the Settings `(File > Preferences > Settings)`:
+Given the above, if you wish to enable experimental Git support, add the following entry to the VS Code Settings `(File > Preferences > Settings)`:
 ```javascript
 "teamcity.experimental.git.support": "true" 
 ```
